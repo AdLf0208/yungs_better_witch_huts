@@ -1,10 +1,22 @@
+# YUNG's Better Witch Huts 1.21.1-NeoForge-4.1.1, carried from the ATM10 1.21.1 jar.
+# Licence: LGPL-3.0-only (META-INF/neoforge.mods.toml: license = "LGPLv3");
+# the text travels in assets/betterwitchhuts/license.txt inside this package and
+# as LICENSE at the port root. Local use only until publishing is approved.
 id = "betterwitchhuts"
 name = "YUNG's Better Witch Huts"
 version = "0.2.0"
 description = "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the swamps."
 authors = ["YUNGNICKYOUNG", "Acarii"]
-# A content mod: worldgen data and assets, no code (API 0.2).
 api = "0.2"
 side = "both"
-# registries: "May add blocks, items, mob effects and entity types to your worlds".
 capabilities = ["registries"]
+# Port record only - NOT shipped. The delivered package is built from content/,
+# whose horizon-mod.toml deliberately has no [native] section: this is a
+# content-only .hmod (registry kind = "mod"), and a [native] section in the
+# shipped manifest would make fetch reject it as a native package. The section
+# below records the campaign pin this package was re-gated and proven at; do
+# not build a package from this root manifest.
+[native]
+game = "26.3"
+horizon = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
